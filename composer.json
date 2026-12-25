@@ -8,7 +8,7 @@
         "phalcon/phalcon": "^6.0"
     },
     "require-dev": {
-        "phalcon/crest": "^2.0"
+        "phalcon/crest": "^2.1"
     },
     "autoload": {
         "psr-4": {
